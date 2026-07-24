@@ -45,7 +45,7 @@
   },
   "dependencies": {
     "@openrouter/sdk": "^0.13.7",
-    "openclaw": "2026.6.9"
+    "openclaw": "2026.7.1"
   },
   "files": [
     "bin/",
